@@ -4,7 +4,7 @@
  * @author (your name)
  * @version (a version number or a date)
  */
-public class SimpleRules {
+public class Scenerio62 {
     public static void main(String[] args) {
 
         String categories[] = {"Fiction", "Nepali"};
